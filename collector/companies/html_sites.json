@@ -1,0 +1,17 @@
+{
+  "companies": [
+    {"company": "Deloitte", "platform": "successfactors_html", "key": "deloitte-india",
+     "base": "https://southasiacareers.deloitte.com"},
+    {"company": "EY", "platform": "successfactors_html", "key": "ey",
+     "base": "https://careers.ey.com", "extra_params": {"optionsFacetsDD_country": "IN"}},
+    {"company": "NTT DATA", "platform": "successfactors_html", "key": "nttdata",
+     "base": "https://careers-inc.nttdata.com"},
+    {"company": "Birlasoft", "platform": "successfactors_html", "key": "birlasoft",
+     "base": "https://jobs.birlasoft.com"},
+    {"company": "Wipro", "platform": "wipro_sitemap", "key": "wipro",
+     "base": "https://careers.wipro.com",
+     "note": "Sitemap slugs are matched on title only: Salesforce jobs with generic titles are missed."},
+    {"company": "Tech Mahindra", "platform": "techmahindra", "key": "techmahindra",
+     "url": "https://careers.techmahindra.com/CurrentOpportunity.aspx"}
+  ]
+}

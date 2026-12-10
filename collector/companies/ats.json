@@ -1,0 +1,15 @@
+{
+  "companies": [
+    {
+      "company": "Salesforce", "platform": "workday", "key": "salesforce", "salesforce_inc": true,
+      "host": "salesforce.wd12.myworkdayjobs.com", "tenant": "salesforce", "site": "External_Career_Site",
+      "facets": {"CF_-_REC_-_LRV_-_Job_Posting_Anchor_-_Country_from_Job_Posting_Location_Extended": ["c4f78be1a8f14da0ab49ce1162348a5e"]},
+      "search_terms": [""],
+      "note": "All India jobs are fetched; the Salesforce-skill filter decides which count (user decision)."
+    },
+    {"company": "Conga", "platform": "greenhouse", "key": "conga", "board": "conga"},
+    {"company": "nCino", "platform": "greenhouse", "key": "ncino", "board": "ncinoinc"},
+    {"company": "Veeva Systems", "platform": "lever", "key": "veeva", "site": "veeva"},
+    {"company": "Gearset", "platform": "ashby", "key": "gearset", "board": "gearset"}
+  ]
+}

@@ -1,0 +1,14 @@
+# secrets
+.env
+# local data (rebuilt by the daily job)
+data/
+logs/
+tracker/*.xlsx
+# python
+collector/.venv/
+__pycache__/
+.pytest_cache/
+# node
+dashboard/node_modules/
+dashboard/.next/
+.DS_Store

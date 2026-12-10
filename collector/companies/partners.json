@@ -1,0 +1,17 @@
+{
+  "companies": [
+    {"company": "Cloud Analogy", "platform": "keka", "key": "cloudanalogy",
+     "subdomain": "cloudanalogy", "widget_id": "14057a21-10ab-43fe-b8b7-38379e9f8dac"},
+    {"company": "Copado", "platform": "rippling", "key": "copado", "board": "copado"},
+    {"company": "CloudFulcrum", "platform": "cloudfulcrum", "key": "cloudfulcrum",
+     "url": "https://www.cloudfulcrum.com/careers/",
+     "note": "robots.txt Content-Signal ai-train=no, use=reference: listings are only referenced; one request per run."},
+    {"company": "Grazitti Interactive", "platform": "grazitti", "key": "grazitti",
+     "url": "https://www.grazitti.com/company/careers/job-listing/"},
+    {"company": "Cyntexa", "platform": "cyntexa", "key": "cyntexa", "url": "https://cyntexa.com/careers/"},
+    {"company": "Ksolves", "platform": "ksolves", "key": "ksolves", "url": "https://www.ksolves.com/careers"},
+    {"company": "Girikon", "platform": "girikon", "key": "girikon", "url": "https://www.girikon.com/career/"},
+    {"company": "Concretio", "platform": "concretio", "key": "concretio", "url": "https://www.concret.io/careers",
+     "note": "Squarespace ?format=json is disallowed by robots.txt; the HTML page is parsed instead."}
+  ]
+}

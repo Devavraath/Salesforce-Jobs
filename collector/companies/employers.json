@@ -1,0 +1,25 @@
+{
+  "companies": [
+    {"company": "Accenture", "platform": "accenture", "key": "accenture", "country_site": "in-en"},
+    {"company": "IBM", "platform": "ibm", "key": "ibm",
+     "note": "Descriptions are search snippets; the job detail page is bot-protected and not requested."},
+    {"company": "Capgemini", "platform": "capgemini", "key": "capgemini", "country_code": "en-in", "path": "in-en"},
+    {"company": "KPMG", "platform": "oracle_ce", "key": "kpmg-kgs",
+     "host": "ejgk.fa.em2.oraclecloud.com", "site": "CX_3", "note": "KPMG Global Services (KGS)"},
+    {"company": "KPMG", "platform": "oracle_ce", "key": "kpmg-kdn",
+     "host": "ejgk.fa.em2.oraclecloud.com", "site": "CX_3001", "note": "KPMG Delivery Network India"},
+    {"company": "Hexaware", "platform": "oracle_ce", "key": "hexaware",
+     "host": "fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com", "site": "CX_1",
+     "job_url": "https://jobs.hexaware.com/#en/sites/CX_1/job/{id}"},
+    {"company": "LTIMindtree", "platform": "ripplehire", "key": "ltimindtree",
+     "host": "ltm.ripplehire.com", "token": "xviyQvbnyYZdGtozXoNm", "geo": "India"},
+    {"company": "Mphasis", "platform": "ripplehire", "key": "mphasis",
+     "host": "mphasis.ripplehire.com", "token": "ty4DfyWddnOrtpclQeia", "geo": "IND"},
+    {"company": "Persistent Systems", "platform": "zwayam", "key": "persistent",
+     "domain": "careers.persistent.com", "company_id": "MTYzNDQ=",
+     "job_url_base": "https://careers.persistent.com/jobview/"},
+    {"company": "Coforge", "platform": "zwayam", "key": "coforge",
+     "domain": "careers.coforge.com", "company_id": "MTUxNzM=",
+     "job_url_base": "https://careers.coforge.com/coforge/jobview/"}
+  ]
+}
